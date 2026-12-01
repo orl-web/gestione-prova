@@ -5,15 +5,35 @@ Questa pagina contiene **solo il programma da installare**, non il codice.
 
 ## Scarica
 
-👉 **[Scarica Gestione per Windows](https://github.com/orl-web/gestione-prova/releases/latest/download/Gestione-setup.exe)**
+| Il tuo computer | Scarica |
+|---|---|
+| **Windows** | 👉 [Gestione-setup.exe](https://github.com/orl-web/gestione-prova/releases/latest/download/Gestione-setup.exe) |
+| **Linux Mint, Zorin OS, Ubuntu, Debian** | 👉 [Gestione-linux.deb](https://github.com/orl-web/gestione-prova/releases/latest/download/Gestione-linux.deb) |
+| **Fedora** | 👉 [Gestione-linux.rpm](https://github.com/orl-web/gestione-prova/releases/latest/download/Gestione-linux.rpm) |
+| Altri Linux | [Gestione-linux.AppImage](https://github.com/orl-web/gestione-prova/releases/latest/download/Gestione-linux.AppImage) |
 
 (Tutte le versioni: [pagina delle versioni](https://github.com/orl-web/gestione-prova/releases))
 
 ## Installare
 
+**Windows**
 1. Apri il file scaricato `Gestione-setup.exe`.
 2. Windows può dire «PC protetto»: premi **«Ulteriori informazioni» → «Esegui comunque»**. Il programma non è ancora firmato.
-3. Alla prima apertura scegli una password e **scrivi su carta il codice di recupero**.
+
+**Linux Mint / Zorin / Ubuntu**: doppio clic su `Gestione-linux.deb` → «Installa pacchetto» (chiede la tua password).
+Da terminale: `sudo apt install ./Gestione-linux.deb`
+
+**Fedora**: doppio clic su `Gestione-linux.rpm` → si apre «Software» → «Installa».
+Da terminale: `sudo dnf install ./Gestione-linux.rpm`
+
+**Altri Linux**: tasto destro su `Gestione-linux.AppImage` → Proprietà → Permessi → «Consenti l'esecuzione come programma», poi doppio clic.
+
+Poi apri **Gestione** dal menu dei programmi. Alla prima apertura scegli una password e **scrivi su carta il codice di recupero**.
+
+## E il NAS?
+
+Sul NAS (OpenMediaVault, fnOS…) **non si installa niente**: basta una cartella condivisa da scegliere nella pagina «Sincronizza» di ogni computer, così tutti vedono gli stessi dati.
+Per chi vuole sperimentare il servizio per il telefono c'è [gestione-nodo-linux-x86_64.tar.gz](https://github.com/orl-web/gestione-prova/releases/latest/download/gestione-nodo-linux-x86_64.tar.gz) (istruzioni nel file `LEGGIMI.md` dentro l'archivio; non ancora per dati veri).
 
 I dati restano solo sul tuo computer, cifrati. Il programma non manda niente su internet.
 
